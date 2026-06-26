@@ -12,7 +12,7 @@ public class MultiTaskRunner implements Command {
 	@Override
 	public void runTasks(Integer multitaskInterval) {
 		
-		System.out.println("Running multi tasks at Interval= " + multitaskInterval);
+		System.out.println(" Running multi tasks at Intervals of (ms): " + multitaskInterval);
 	
 	try {
 		Queue<TaskDescriptor> taskList = TaskRepositoryService.getRepository().get(multitaskInterval);
@@ -23,7 +23,7 @@ public class MultiTaskRunner implements Command {
 			
 			MultiTask aTask = MultiTaskFactory.getInstance(ts); /*Factory Method*/
 			Thread t = new Thread(aTask);
-			System.out.println("Executing from MultiTask, of type: " + ts.toString() + " Corresponding with: " + aTask.toString() + " Sleeping interval is (ms): " + multitaskInterval );
+			System.out.println(" Executing from MultiTask, of type: " + ts.toString() + " Corresponding with: " + aTask.toString() + " Sleeping interval is (ms): " + multitaskInterval );
 			
 			t.start();
 			

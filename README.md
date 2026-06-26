@@ -1,7 +1,7 @@
 #Multitaskrunner
 
 ###Author: Daizcone
-###Date: June-25-2026
+#####Date: June-25-2026
 
 ##Vision
 With this Simulation we will approach  a task executor that depends on a service providing a Map with the time restrictions (in milliseconds) for
@@ -31,39 +31,39 @@ MultiTaskRunner.java
 TaskRepositoryService.java
 
 ##Output1 (With random execution times (milliseconds) in ranges)
-Running multi tasks at Interval= 82
- Counter  and TAskDescriptor : 1   WAITExecuting from MultiTask, of type: WAIT Corresponding with: com.daizcone.mrunner1.WaitMultiTask@7dc222ae Sleeping interval is (ms): 82
-Executing TASK: (multitaskId->1 descriptor-> WAIT thisTaskId-> 278
-Solving problem that will take (ms): 278
- Counter  and TAskDescriptor : 1   THINKExecuting from MultiTask, of type: THINK Corresponding with: com.daizcone.mrunner1.ThinkMultiTask@6483f5ae Sleeping interval is (ms): 82
-Executing TASK: (multitaskId->1 descriptor-> THINK thisTaskId-> 548
-Solving problem that will take (ms): 548
- Counter  and TAskDescriptor : 1   FASTExecuting from MultiTask, of type: FAST Corresponding with: com.daizcone.mrunner1.FastMultiTask@73d4cc9e Sleeping interval is (ms): 82
-Executing TASK: (multitaskId->1 descriptor-> FAST thisTaskId-> 41
-Solving problem that will take (ms): 41
-Running multitasks 1 of 3 with a sleep interval of (ms) : 82  
-Running multi tasks at Interval= 100
- Counter  and TAskDescriptor : 2   WAITExecuting from MultiTask, of type: WAIT Corresponding with: com.daizcone.mrunner1.WaitMultiTask@5427c60c Sleeping interval is (ms): 100
-Executing TASK: (multitaskId->2 descriptor-> WAIT thisTaskId-> 197
-Solving problem that will take (ms): 197
- Counter  and TAskDescriptor : 3   WAITExecuting from MultiTask, of type: WAIT Corresponding with: com.daizcone.mrunner1.WaitMultiTask@543e710e Sleeping interval is (ms): 100
-Executing TASK: (multitaskId->3 descriptor-> WAIT thisTaskId-> 151
-Solving problem that will take (ms): 151
- Counter  and TAskDescriptor : 2   THINKExecuting from MultiTask, of type: THINK Corresponding with: com.daizcone.mrunner1.ThinkMultiTask@3d0f8e03 Sleeping interval is (ms): 100
-Executing TASK: (multitaskId->2 descriptor-> THINK thisTaskId-> 576
-Solving problem that will take (ms): 576
-Running multitasks 2 of 3 with a sleep interval of (ms) : 100  
-Running multi tasks at Interval= 137
- Counter  and TAskDescriptor : 3   THINKExecuting from MultiTask, of type: THINK Corresponding with: com.daizcone.mrunner1.ThinkMultiTask@44f75083 Sleeping interval is (ms): 137
-Executing TASK: (multitaskId->3 descriptor-> THINK thisTaskId-> 501
-Solving problem that will take (ms): 501
- Counter  and TAskDescriptor : 4   THINKExecuting from MultiTask, of type: THINK Corresponding with: com.daizcone.mrunner1.ThinkMultiTask@43d7741f Sleeping interval is (ms): 137
-Executing TASK: (multitaskId->4 descriptor-> THINK thisTaskId-> 931
-Solving problem that will take (ms): 931
- Counter  and TAskDescriptor : 2   FASTExecuting from MultiTask, of type: FAST Corresponding with: com.daizcone.mrunner1.FastMultiTask@69379752 Sleeping interval is (ms): 137
-Executing TASK: (multitaskId->2 descriptor-> FAST thisTaskId-> 61
-Solving problem that will take (ms): 61
-Running multitasks 3 of 3 with a sleep interval of (ms) : 137  
+ Running multi tasks at Intervals of (ms): 97
+ Counter for TAskDescriptor is : 1  of descriptor  THINK Executing from MultiTask, of type: THINK Corresponding with: com.daizcone.mrunner1.ThinkMultiTask@7dc222ae Sleeping interval is (ms): 97
+ Executing TASK: (multitaskId->1 descriptor-> THINK thisTaskId-> 925)
+Solving problem that will take (ms): 925
+ Counter for TAskDescriptor is : 2  of descriptor  THINK Executing from MultiTask, of type: THINK Corresponding with: com.daizcone.mrunner1.ThinkMultiTask@8b87145 Sleeping interval is (ms): 97
+ Executing TASK: (multitaskId->2 descriptor-> THINK thisTaskId-> 577)
+Solving problem that will take (ms): 577
+ Counter for TAskDescriptor is : 1  of descriptor  FAST Executing from MultiTask, of type: FAST Corresponding with: com.daizcone.mrunner1.FastMultiTask@382db087 Sleeping interval is (ms): 97
+ Executing TASK: (multitaskId->1 descriptor-> FAST thisTaskId-> 89)
+Solving problem that will take (ms): 89
+ Running multitasks 1 of 3 with a sleep interval of (ms) : 97  
+ Running multi tasks at Intervals of (ms): 162
+ Counter for TAskDescriptor is : 1  of descriptor  WAIT Executing from MultiTask, of type: WAIT Corresponding with: com.daizcone.mrunner1.WaitMultiTask@5427c60c Sleeping interval is (ms): 162
+ Executing TASK: (multitaskId->1 descriptor-> WAIT thisTaskId-> 145)
+Solving problem that will take (ms): 145
+ Counter for TAskDescriptor is : 2  of descriptor  WAIT Executing from MultiTask, of type: WAIT Corresponding with: com.daizcone.mrunner1.WaitMultiTask@543e710e Sleeping interval is (ms): 162
+ Executing TASK: (multitaskId->2 descriptor-> WAIT thisTaskId-> 150)
+Solving problem that will take (ms): 150
+ Counter for TAskDescriptor is : 3  of descriptor  THINK Executing from MultiTask, of type: THINK Corresponding with: com.daizcone.mrunner1.ThinkMultiTask@3d0f8e03 Sleeping interval is (ms): 162
+ Executing TASK: (multitaskId->3 descriptor-> THINK thisTaskId-> 710)
+Solving problem that will take (ms): 710
+ Running multitasks 2 of 3 with a sleep interval of (ms) : 162  
+ Running multi tasks at Intervals of (ms): 69
+ Counter for TAskDescriptor is : 3  of descriptor  WAIT Executing from MultiTask, of type: WAIT Corresponding with: com.daizcone.mrunner1.WaitMultiTask@44f75083 Sleeping interval is (ms): 69
+ Executing TASK: (multitaskId->3 descriptor-> WAIT thisTaskId-> 173)
+Solving problem that will take (ms): 173
+ Counter for TAskDescriptor is : 4  of descriptor  THINK Executing from MultiTask, of type: THINK Corresponding with: com.daizcone.mrunner1.ThinkMultiTask@43d7741f Sleeping interval is (ms): 69
+ Executing TASK: (multitaskId->4 descriptor-> THINK thisTaskId-> 599)
+Solving problem that will take (ms): 599
+ Counter for TAskDescriptor is : 2  of descriptor  FAST Executing from MultiTask, of type: FAST Corresponding with: com.daizcone.mrunner1.FastMultiTask@69379752 Sleeping interval is (ms): 69
+ Executing TASK: (multitaskId->2 descriptor-> FAST thisTaskId-> 4)
+Solving problem that will take (ms): 4
+ Running multitasks 3 of 3 with a sleep interval of (ms) : 69  
 
 #####End
 

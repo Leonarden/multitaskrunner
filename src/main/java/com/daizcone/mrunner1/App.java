@@ -22,7 +22,7 @@ public class App {
 			while(iter.hasNext()) {
 				multiTaskId = iter.next();
 				runner.runTasks(multiTaskId);
-				System.out.println("Running multitasks "+ (i+1 ) +" of " + size + " with a sleep interval of (ms) : " + multiTaskId + "  ");
+				System.out.println(" Running multitasks "+ (i+1 ) +" of " + size + " with a sleep interval of (ms) : " + multiTaskId + "  ");
 				i++;
 			}
 		}else {

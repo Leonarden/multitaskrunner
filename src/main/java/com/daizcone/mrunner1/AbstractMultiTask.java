@@ -18,7 +18,7 @@ public abstract class AbstractMultiTask implements MultiTask {
 	public void run() {
 	
 		try {
-			System.out.println("Executing TASK: (multitaskId->" + multiTaskId + " descriptor-> " + descriptor + " thisTaskId-> " + this.task.getId());
+			System.out.println(" Executing TASK: (multitaskId->" + multiTaskId + " descriptor-> " + descriptor + " thisTaskId-> " + this.task.getId()+")");
 		
 			this.task.solveProblem();
 		
